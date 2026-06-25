@@ -1,0 +1,68 @@
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+}
+
+button {
+  padding: 10px 15px;
+  margin: 8px;
+  cursor: pointer;
+}
+
+.field-box {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 8px;
+}
+
+input,
+select,
+textarea {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+.preview-form {
+  border: 2px solid #333;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.preview-field {
+  margin-bottom: 15px;
+}
+
+span {
+  color: red;
+}
+.success {
+  color: green;
+  font-weight: bold;
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+}
+.success {
+  color: green;
+  font-weight: bold;
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+}.success {
+  color: green;
+  font-weight: bold;
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+}
